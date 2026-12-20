@@ -1,0 +1,17 @@
+{
+  "name": "Géographie Quest — The École",
+  "short_name": "Géographie Quest",
+  "description": "Explorer le monde, comprendre les territoires. Programme de géographie CM2.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#5CB8B2",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "./assets/logo-the-ecole.png",
+      "sizes": "880x300",
+      "type": "image/png"
+    }
+  ]
+}
